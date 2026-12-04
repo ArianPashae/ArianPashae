@@ -159,10 +159,10 @@ class ArianPashae {
     </td>
     <td valign="top" width="50%">
       <h4>🪶&nbsp;<a href="https://github.com/SalamLang/Salam" target="_blank">Salam Programming Language</a></h4>
-      <p>Authored <b>11 merged C runtime & stdlib fixes</b> covering self-extension UAF (<a href="https://github.com/SalamLang/Salam/pull/3646" target="_blank">#3646</a>), heap read clamping (<a href="https://github.com/SalamLang/Salam/pull/3048" target="_blank">#3048</a>), memory leaks (<a href="https://github.com/SalamLang/Salam/pull/3039" target="_blank">#3039</a>, <a href="https://github.com/SalamLang/Salam/pull/3054" target="_blank">#3054</a>), and parser guarantees (<a href="https://github.com/SalamLang/Salam/pull/3042" target="_blank">#3042</a>).</p>
-      <a href="https://github.com/SalamLang/Salam/pulls?q=is%3Apr+author%3AArianPashae+is%3Amerged" target="_blank"><img src="https://img.shields.io/badge/11%20PRs-MERGED-success?style=flat-square&logo=github&labelColor=111111" alt="11 Merged PRs" /></a>
+      <p>Authored <b>17 merged compiler, runtime & stdlib fixes</b> covering unsigned constant folding (<a href="https://github.com/SalamLang/Salam/pull/4614" target="_blank">#4614</a>, <a href="https://github.com/SalamLang/Salam/pull/4631" target="_blank">#4631</a>), deflate limit bypass (<a href="https://github.com/SalamLang/Salam/pull/4616" target="_blank">#4616</a>), JSON/ZIP hardening (<a href="https://github.com/SalamLang/Salam/pull/4615" target="_blank">#4615</a>, <a href="https://github.com/SalamLang/Salam/pull/4617" target="_blank">#4617</a>, <a href="https://github.com/SalamLang/Salam/pull/4630" target="_blank">#4630</a>), and C runtime UAF/leak fixes (<a href="https://github.com/SalamLang/Salam/pull/3646" target="_blank">#3646</a>, <a href="https://github.com/SalamLang/Salam/pull/3048" target="_blank">#3048</a>).</p>
+      <a href="https://github.com/SalamLang/Salam/pulls?q=is%3Apr+author%3AArianPashae+is%3Amerged" target="_blank"><img src="https://img.shields.io/badge/17%20PRs-MERGED-success?style=flat-square&logo=github&labelColor=111111" alt="17 Merged PRs" /></a>
       <img src="https://img.shields.io/github/stars/SalamLang/Salam?style=flat-square&label=STARS&color=FFB800&logo=github&labelColor=111111" alt="Salam Stars" />
-      <img src="https://img.shields.io/badge/C%20%E2%80%A2%20Compiler-00D9FF?style=flat-square&labelColor=111111" alt="Stack" />
+      <img src="https://img.shields.io/badge/Compiler%20%E2%80%A2%20Stdlib-00D9FF?style=flat-square&labelColor=111111" alt="Stack" />
     </td>
   </tr>
   <tr>
@@ -222,14 +222,21 @@ class ArianPashae {
 
 <table>
   <tr>
-    <td valign="top" width="50%">
+    <td valign="top" width="33%">
+      <h4>👻&nbsp;<a href="https://github.com/ArianPashae/NodeSpecter" target="_blank">NodeSpecter — Linux & WHM/cPanel Monitoring Bot</a></h4>
+      <sub>Real-time Telegram monitoring & ops daemon for Linux, WHM/cPanel, LiteSpeed, CloudLinux LVE, CSF, Exim, and MariaDB.</sub>
+      <br /><br />
+      <a href="https://github.com/ArianPashae/NodeSpecter" target="_blank"><img src="https://img.shields.io/github/stars/ArianPashae/NodeSpecter?style=flat-square&label=STARS&color=00D9FF&logo=github&labelColor=111111" alt="NodeSpecter Stars" /></a>
+      <img src="https://img.shields.io/badge/Python%20%E2%80%A2%20Ops%20%26%20Infra-10B981?style=flat-square&labelColor=111111" alt="Python Ops" />
+    </td>
+    <td valign="top" width="33%">
       <h4>📅&nbsp;<a href="https://github.com/ArianPashae/AzadWeekBot" target="_blank">AzadWeekBot — Academic Calendar Bot & Mini App</a></h4>
       <sub>Smart Telegram Bot and native WebApp / PWA engineered for Islamic Azad University students to track Odd & Even academic weeks.</sub>
       <br /><br />
       <a href="https://github.com/ArianPashae/AzadWeekBot" target="_blank"><img src="https://img.shields.io/github/stars/ArianPashae/AzadWeekBot?style=flat-square&label=STARS&color=9745F5&logo=github&labelColor=111111" alt="AzadWeekBot Stars" /></a>
       <img src="https://img.shields.io/badge/Telegram%20Bot%20%26%20PWA-00D9FF?style=flat-square&labelColor=111111" alt="Telegram Mini App" />
     </td>
-    <td valign="top" width="50%">
+    <td valign="top" width="33%">
       <h4>🎨&nbsp;<a href="https://github.com/ArianPashae/ArianPashae-Discord-Theme" target="_blank">ArianPashae Discord Theme</a></h4>
       <sub>Sleek Obsidian & Cyber-Violet theme tailored for Vencord, BetterDiscord, and Vesktop clients with refined contrast and token styling.</sub>
       <br /><br />
